@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title data-l10n="0:policy_privacy_page_title">
+      Privacy policy | PDF Preflight
+    </title>
+    <meta
+      name="description"
+      content="What stays on your device and what goes online"
+      data-l10n-content="policy_privacy_subtitle" />
+    <meta name="theme-color" content="#4f46e5" />
+    <link rel="icon" href="./assets/icon-128.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./privacy.js"></script>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12.5 4.5 4.5L19 7.5" />
+      </symbol>
+    </svg>
+    <a class="skip-link" href="#main" data-l10n="0:skip_to_main_content"
+      >Skip to main content</a
+    >
+    <header class="lp-header lp-shell" id="siteHeader">
+      <a
+        class="lp-brand"
+        href="https://leozheng0729.github.io/source/pdf/"
+        aria-label="PDF Preflight home"
+        data-l10n-aria-label="pdf_preflight_home">
+        <img src="./assets/icon-128.png" alt="" />
+        <span data-l10n="0:pdf_preflight_2">PDF Preflight</span>
+      </a>
+      <div class="lp-hact">
+        <div class="lp-language">
+          <button
+            type="button"
+            class="lp-language-trigger"
+            id="siteLanguage"
+            aria-label="Language: English"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            aria-controls="siteLanguageMenu">
+            <svg
+              class="lp-language-globe"
+              viewBox="0 0 24 24"
+              aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z" />
+            </svg>
+            <span class="lp-language-name" lang="en">English</span>
+            <span class="lp-language-short" lang="en" aria-hidden="true"
+              >EN</span
+            >
+            <svg
+              class="lp-language-chevron"
+              viewBox="0 0 16 16"
+              aria-hidden="true">
+              <path d="m4 6 4 4 4-4" />
+            </svg>
+          </button>
+          <div
+            class="lp-language-menu"
+            id="siteLanguageMenu"
+            role="menu"
+            aria-labelledby="siteLanguage"
+            hidden>
+            <button
+              type="button"
+              role="menuitemradio"
+              aria-checked="true"
+              tabindex="-1"
+              data-language="en"
+              data-short-label="EN">
+              <span lang="en">English</span>
+              <svg aria-hidden="true"><use href="#i-check" /></svg>
+            </button>
+            <button
+              type="button"
+              role="menuitemradio"
+              aria-checked="false"
+              tabindex="-1"
+              data-language="zh_CN"
+              data-short-label="中文">
+              <span lang="zh-CN">中文（中国）</span>
+              <svg aria-hidden="true"><use href="#i-check" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main id="main" class="lp-privacy" tabindex="-1">
+      <article class="privacy-sheet" aria-labelledby="privacyTitle">
+        <h1 id="privacyTitle" data-l10n="0:privacy_policy">Privacy policy</h1>
+        <p class="privacy-intro" data-l10n="0:policy_privacy_subtitle">
+          What stays on your device and what goes online
+        </p>
+        <div class="privacy-copy" id="privacyCopy">
+          <h2>PDF files and local processing</h2>
+          <p>
+            PDF Preflight opens and processes your files on your device. PDF
+            contents, search results, redaction marks, and verification results
+            are not uploaded to our servers. The extension leaves the original
+            file unchanged and saves the output as a separate copy.
+          </p>
+          <h2>Account and sign-in data</h2>
+          <p>
+            If you sign in with email or Google, Supabase handles authentication
+            and verifies account access. The extension uses Google's identity
+            service only when you choose Sign in with Google. The account
+            service may record your user ID, email address, sign-in time, and
+            extension details such as its ID and version to administer your
+            account.
+          </p>
+          <h2>Payment and account access</h2>
+          <p>
+            Stripe processes payments. We use your purchase email and order
+            records to verify access. The extension and this website do not
+            receive your full card number.
+          </p>
+          <h2>Optional local AI model</h2>
+          <p>
+            If you choose to download a model for local AI analysis, the
+            extension requests access to Hugging Face and its download domains.
+            The model is stored on your device. Your document text and analysis
+            results are not sent to Hugging Face or an AI service. Once the
+            model is downloaded, analysis can run offline.
+          </p>
+          <h2>Preferences stored on your device</h2>
+          <p>
+            The extension stores appearance settings and reusable redaction
+            preferences locally so they are available the next time you open it.
+            Clearing the extension's local data may reset those preferences.
+          </p>
+          <h2>Privacy requests and contact</h2>
+          <p>
+            To ask a privacy question or request access to or deletion of your
+            account data, email
+            <a href="mailto:wp569359120@gmail.com">wp569359120@gmail.com</a>.
+            Please do not send passwords, full card numbers, or sensitive PDFs.
+          </p>
+        </div>
+      </article>
+    </main>
+    <footer class="lp-footer">
+      <div class="lp-shell footer-row">
+        <a class="lp-brand" href="https://leozheng0729.github.io/source/pdf/">
+          <img src="./assets/icon-128.png" alt="" />
+          <span data-l10n="0:pdf_preflight_2">PDF Preflight</span>
+        </a>
+        <nav
+          class="footer-links"
+          aria-label="Policies and help"
+          data-l10n-aria-label="policies_and_help">
+          <a
+            href="https://leozheng0729.github.io/source/pdf/"
+            data-l10n="0:back_to_home"
+            >Back to home</a
+          >
+          <a href="mailto:wp569359120@gmail.com" data-l10n="0:contact_support"
+            >Contact support</a
+          >
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -203,7 +203,7 @@ export function initCommon(root = document, { titleKey } = {}) {
   const toggle = find("navToggle")
   const translate = bindTranslations(root)
   const pageLinks = root.querySelectorAll(
-    'a[href^="./index.html"], a[href^="./pro.html"]'
+    'a[href^="./index.html"], a[href^="./pro.html"], a[href^="./privacy.html"]'
   )
   let returnFocus, selectedPolicy
 
