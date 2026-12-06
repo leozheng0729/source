@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title data-l10n="0:upgrade_to_pro_pdf_preflight">
+      升级 Pro — PDF 发前检查
+    </title>
+    <meta
+      name="description"
+      content="一次付费 US$19.99 解锁 PDF 发前检查 Pro：本地 AI 查找敏感文字、多版本交付、统一匿名、自定义遮盖文字和整页平铺水印。无订阅，不自动续费。"
+      data-l10n-content="unlock_pdf_preflight_pro_for_one" />
+    <meta name="theme-color" content="#4f46e5" />
+    <link rel="icon" href="./assets/icon-128.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- ============ 图标精灵 ============ -->
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      style="position: absolute; width: 0; height: 0; overflow: hidden"
+      aria-hidden="true">
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12.5 4.5 4.5L19 7.5" />
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path d="M12 3 5 6v5c0 4.4 3 8.2 7 10 4-1.8 7-5.6 7-10V6l-7-3Z" />
+        <path d="m9.5 12 1.7 1.7 3.5-3.7" />
+      </symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24">
+        <rect x="4.5" y="10" width="15" height="11" rx="2" />
+        <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+      </symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24">
+        <path d="m12 3 9 5-9 5-9-5 9-5Z" />
+        <path d="m3 13 9 5 9-5" />
+      </symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24">
+        <path
+          d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6L12 3Z" />
+        <path
+          d="M18.5 15l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7.7-1.8Z" />
+      </symbol>
+      <symbol id="i-text" viewBox="0 0 24 24">
+        <path d="M5 6V4h14v2M12 4v16M9 20h6" />
+      </symbol>
+      <symbol id="i-compare" viewBox="0 0 24 24">
+        <path d="M12 3v18M7 7 3 12l4 5M17 7l4 5-4 5" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14m0 0-5-5m5 5-5 5" />
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6 6 18" />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M4 7h16M4 12h16M4 17h16" />
+      </symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24">
+        <path d="M20 7v5h-5" />
+        <path d="M19 12a7 7 0 1 0-2 5" />
+      </symbol>
+      <symbol id="i-loader" viewBox="0 0 24 24">
+        <path d="M12 3a9 9 0 1 0 9 9" />
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5" />
+        <path d="m15.5 15.5 4 4" />
+      </symbol>
+    </svg>
+
+    <a class="skip-link" href="#top" data-l10n="0:skip_to_main_content"
+      >跳到主要内容</a
+    >
+
+    <!-- ============ 顶部导航 ============ -->
+    <header class="lp-header lp-shell" id="siteHeader">
+      <a
+        class="lp-brand"
+        href="./index.html"
+        aria-label="PDF 发前检查 首页"
+        data-l10n-aria-label="pdf_preflight_home">
+        <img src="./assets/icon-128.png" alt="" /><span
+          data-l10n="0:pdf_preflight_2"
+          >PDF 发前检查</span
+        >
+      </a>
+      <nav
+        class="lp-nav"
+        id="mainNav"
+        aria-label="主导航"
+        data-l10n-aria-label="main_navigation">
+        <a href="./index.html#steps" data-l10n="0:how_it_works">操作步骤</a
+        ><a href="./index.html#security" data-l10n="0:privacy">为什么放心</a
+        ><a href="./index.html#price" data-l10n="0:pricing">价格</a
+        ><a href="#faq" data-l10n="0:purchase_faq">购买 FAQ</a>
+      </nav>
+      <div class="lp-hact">
+        <div class="lp-language">
+          <button
+            type="button"
+            class="lp-language-trigger"
+            id="siteLanguage"
+            aria-label="语言：中文（中国）"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            aria-controls="siteLanguageMenu">
+            <svg
+              class="lp-language-globe"
+              viewBox="0 0 24 24"
+              aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z" />
+            </svg>
+            <span class="lp-language-name" lang="zh-CN">中文（中国）</span>
+            <span class="lp-language-short" lang="zh-CN" aria-hidden="true"
+              >中文</span
+            >
+            <svg
+              class="lp-language-chevron"
+              viewBox="0 0 16 16"
+              aria-hidden="true">
+              <path d="m4 6 4 4 4-4" />
+            </svg>
+          </button>
+          <div
+            class="lp-language-menu"
+            id="siteLanguageMenu"
+            role="menu"
+            aria-labelledby="siteLanguage"
+            hidden>
+            <button
+              type="button"
+              role="menuitemradio"
+              aria-checked="false"
+              tabindex="-1"
+              data-language="en"
+              data-short-label="EN">
+              <span lang="en">English</span>
+              <svg aria-hidden="true"><use href="#i-check" /></svg>
+            </button>
+            <button
+              type="button"
+              role="menuitemradio"
+              aria-checked="true"
+              tabindex="-1"
+              data-language="zh_CN"
+              data-short-label="中文">
+              <span lang="zh-CN">中文（中国）</span>
+              <svg aria-hidden="true"><use href="#i-check" /></svg>
+            </button>
+          </div>
+        </div>
+        <a
+          class="lp-chrome"
+          href="https://chromewebstore.google.com/detail/local-pdf-tools-merge-com/pgpmknkdonkolecnkjgmhdjpbfcldbfp"
+          target="_blank"
+          rel="noopener noreferrer">
+          <img src="./assets/chrome-icon.svg" alt="" /><span
+            data-l10n="0:add_to_chrome"
+            >添加到 Chrome</span
+          >
+        </a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="展开导航"
+          aria-expanded="false"
+          data-l10n-aria-label="open_navigation">
+          <svg><use href="#i-menu" /></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ============ 结账确认 ============ -->
+      <section class="checkout lp-shell">
+        <div class="co-head">
+          <p class="eyebrow" style="text-align: center">PDF Preflight Pro</p>
+          <h1 data-l10n="0:pay_once_to_unlock_pdf_preflight">
+            一次付费，解锁 PDF Preflight Pro
+          </h1>
+          <div class="co-price" data-l10n="0:pro_price_and_billing">
+            US$19.99 · 一次性付款
+          </div>
+          <div class="no-sub" data-l10n="0:no_subscription_no_auto_renewal">
+            <svg><use href="#i-check" /></svg>无订阅 · 不自动续费
+          </div>
+        </div>
+
+        <div class="co-grid">
+          <!-- 左侧：权益小样 -->
+          <div class="co-main">
+            <div class="co-card">
+              <h3 data-l10n="0:what_you_can_do_with_pro">
+                Pro 到手后，你能这样处理
+              </h3>
+              <p class="cc-sub" data-l10n="0:pro_samples_description">
+                从发现可能敏感的文字到生成脱敏副本，以下是 Pro 的操作示例。
+              </p>
+              <div class="sample-grid">
+                <div class="sample sample-wide sample-ai">
+                  <div class="s-lbl">
+                    <svg aria-hidden="true"><use href="#i-spark" /></svg>
+                    <span data-l10n="0:local_ai">本地 AI 查找</span>
+                  </div>
+                  <p data-l10n="0:local_ai_pro_overview">
+                    在设备上识别人名、地址等可能敏感的文字，标出位置供你确认。PDF
+                    内容不会上传。
+                  </p>
+                  <ul class="sample-ai-results">
+                    <li data-l10n="0:local_ai_example_person">陈小林 · 人名</li>
+                    <li data-l10n="0:local_ai_example_address">
+                      柳树巷 18 号 · 地址
+                    </li>
+                  </ul>
+                  <p class="fine" data-l10n="0:local_ai_pro_requirements">
+                    需要 WebGPU · 首次使用需下载模型
+                  </p>
+                </div>
+                <div class="sample">
+                  <div class="s-lbl" data-l10n="0:keep_the_last_4_digits">
+                    保留末 4 位
+                  </div>
+                  <div class="s-val">•••• <span class="tail">8000</span></div>
+                </div>
+                <div class="sample">
+                  <div
+                    class="s-lbl"
+                    data-l10n="0:consistent_aliases_across_pages">
+                    跨页统一匿名
+                  </div>
+                  <div
+                    class="s-val"
+                    style="font-family: var(--font)"
+                    data-l10n="0:customer 1:7_occurrences">
+                    客户 <span class="tail">A</span> · 共 7 处
+                  </div>
+                </div>
+                <div class="sample">
+                  <div class="s-lbl" data-l10n="0:custom_text_on_black">
+                    自定义黑底文字
+                  </div>
+                  <div
+                    class="s-val mask"
+                    data-l10n="0:internal_information_hidden">
+                    内部信息已隐藏
+                  </div>
+                </div>
+                <div class="sample">
+                  <div class="s-lbl" data-l10n="0:full_page_tiled_watermarks">
+                    整页平铺水印
+                  </div>
+                  <div class="s-val wm" aria-hidden="true">
+                    <span data-l10n="0:confidential_do_not_share"
+                      >机密 · 请勿转发</span
+                    ><span data-l10n="0:confidential_do_not_share"
+                      >机密 · 请勿转发</span
+                    >
+                    <span data-l10n="0:confidential_do_not_share"
+                      >机密 · 请勿转发</span
+                    ><span data-l10n="0:confidential_do_not_share"
+                      >机密 · 请勿转发</span
+                    >
+                  </div>
+                </div>
+
+                <div class="sample sample-wide">
+                  <div
+                    class="s-lbl"
+                    data-l10n="0:multiple_versions_and_output_comparison">
+                    多版本 + 成品对比
+                  </div>
+                  <div class="versions-shot">
+                    <div class="vcard">
+                      <div class="vc-bar" data-l10n="0:supplier_copy_redacted">
+                        <i></i>供应商版 · 脱敏副本
+                      </div>
+                      <div class="vc-body">
+                        <div class="vc-ln" style="width: 80%"></div>
+                        <div class="vc-ln b" style="width: 52%"></div>
+                        <div class="vc-ln" style="width: 66%"></div>
+                      </div>
+                    </div>
+                    <div class="vcard">
+                      <div
+                        class="vc-bar"
+                        data-l10n="0:accounting_copy_amounts_kept">
+                        <i style="background: var(--green)"></i>会计版 ·
+                        保留金额
+                      </div>
+                      <div class="vc-body">
+                        <div class="vc-ln" style="width: 80%"></div>
+                        <div class="vc-ln k" style="width: 52%"></div>
+                        <div class="vc-ln" style="width: 66%"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <p
+                    class="fine"
+                    style="margin-top: 10px"
+                    data-l10n="0:each_version_has_its_own_marks">
+                    同一原件各存一份标记与成品，互不影响。
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="co-card">
+              <h3 data-l10n="0:includes_everything_in_free">
+                包含 Free 全部功能
+              </h3>
+              <p
+                class="cc-sub"
+                data-l10n="0:process_locally_mark_content_review_search">
+                本机处理、手动标记、查找审核、隐藏信息清理、成品复检与下载。
+              </p>
+              <ul class="pfeat">
+                <li data-l10n="0:local_ai_pro_comparison">
+                  <svg><use href="#i-check" /></svg>本地 AI 查找敏感文字（需要
+                  WebGPU）
+                </li>
+                <li data-l10n="0:custom_text_on_a_black_cover">
+                  <svg><use href="#i-check" /></svg>自定义黑底遮盖文字
+                </li>
+                <li data-l10n="0:keep_the_last_4_digits_of">
+                  <svg><use href="#i-check" /></svg>手机号、银行卡或账号保留末 4
+                  位
+                </li>
+                <li data-l10n="0:replace_matching_values_with_the_same">
+                  <svg><use href="#i-check" /></svg>跨页同值统一匿名替换
+                </li>
+                <li
+                  data-l10n="0:multiple_independent_versions_from_one_original">
+                  <svg><use href="#i-check" /></svg>同一原件的多份独立交付版本
+                </li>
+                <li data-l10n="0:compare_the_original_with_the_output">
+                  <svg><use href="#i-check" /></svg>成品与原件对比
+                </li>
+                <li data-l10n="0:centered_or_full_page_tiled_text">
+                  <svg><use href="#i-check" /></svg
+                  >文字水印居中＋整页平铺，三档密度
+                </li>
+              </ul>
+              <p
+                class="fine"
+                style="margin-top: 14px"
+                data-l10n="0:scans_and_images_need_visual_review">
+                扫描件与图片需目视核对；工具不会自动找全敏感内容。
+              </p>
+            </div>
+          </div>
+
+          <!-- 右侧：订单摘要 -->
+          <aside class="co-card summary">
+            <h3 data-l10n="0:order_summary">订单摘要</h3>
+            <p
+              class="cc-sub"
+              data-l10n="0:confirm_your_account_in_the_extension">
+              在插件内确认账号后，由 Stripe 处理付款
+            </p>
+
+            <div class="sum-row">
+              <span class="sr-k" data-l10n="0:product">商品</span
+              ><span class="sr-v">PDF Preflight Pro</span>
+            </div>
+            <div class="sum-row">
+              <span class="sr-k" data-l10n="0:license">授权方式</span
+              ><span class="sr-v" data-l10n="0:one_time_purchase_linked_to_your"
+                >一次付费 · 账号绑定</span
+              >
+            </div>
+            <div class="sum-row">
+              <span class="sr-k" data-l10n="0:subscription">订阅</span
+              ><span class="sr-v" data-l10n="0:none_no_auto_renewal"
+                >无 · 不自动续费</span
+              >
+            </div>
+            <div class="sum-total">
+              <span class="st-l" data-l10n="0:total_2">合计</span
+              ><span class="st-v">US$19.99 <small>USD</small></span>
+            </div>
+
+            <div id="checkoutStates">
+              <div class="sum-account">
+                <svg aria-hidden="true"><use href="#i-lock" /></svg>
+                <div
+                  class="sa-t"
+                  data-l10n="0:open_pdf_preflight_and_click_pro">
+                  <b data-l10n="0:buy_or_restore_pro_in_the"
+                    >在插件内购买或恢复 Pro</b
+                  >打开 PDF 发前检查，点击工作台右上角的
+                  Pro。登录后，可确认绑定账号并付款。
+                </div>
+              </div>
+              <div class="sum-actions">
+                <a
+                  class="btn btn-primary btn-block"
+                  href="https://chromewebstore.google.com/detail/local-pdf-tools-merge-com/pgpmknkdonkolecnkjgmhdjpbfcldbfp"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-l10n="0:add_to_chrome_for_free"
+                  >免费添加到 Chrome</a
+                >
+                <a
+                  class="btn btn-ghost btn-block"
+                  href="./index.html#steps"
+                  data-l10n="0:see_how_it_works"
+                  >查看使用步骤</a
+                >
+              </div>
+              <div class="sum-links">
+                <button data-policy="support" data-l10n="0:contact_support">
+                  联系支持
+                </button>
+                <button data-policy="privacy" data-l10n="0:privacy_policy">
+                  隐私政策
+                </button>
+                <button data-policy="refund" data-l10n="0:refund_policy">
+                  退款说明
+                </button>
+              </div>
+            </div>
+
+            <p
+              class="sum-fine"
+              data-l10n="0:stripe_processes_payment_this_page_doesnt 1:restore_pro_with_your_account_after">
+              付款由 Stripe 处理 · 本页不收集卡片信息<br />权益绑定账号后，重装插件也可恢复
+            </p>
+          </aside>
+        </div>
+
+        <!-- 完整对比 -->
+        <div class="co-compare">
+          <h2 data-l10n="0:full_free_vs_pro_comparison">
+            Free 与 Pro 完整对比
+          </h2>
+          <details class="comparison" open>
+            <summary data-l10n="0:compare_features">功能对比</summary>
+            <div class="comparison-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col" data-l10n="0:feature">功能</th>
+                    <th scope="col">Free</th>
+                    <th scope="col">Pro</th>
+                  </tr>
+                </thead>
+                <tbody id="compareBodyPro"></tbody>
+              </table>
+            </div>
+          </details>
+        </div>
+
+        <!-- 支付 FAQ -->
+        <section class="co-faq faq" id="faq">
+          <h2
+            style="font-size: 26px; text-align: center; margin-bottom: 28px"
+            data-l10n="0:purchase_faq_2">
+            购买常见问题
+          </h2>
+          <div class="faq-list">
+            <details open>
+              <summary data-l10n="0:will_i_be_charged_again">
+                会续费吗？
+              </summary>
+              <p data-l10n="0:pro_renewal_answer">
+                不会。US$19.99
+                是一次性付款，没有订阅，也不会自动续费。一次开通后长期可用。
+              </p>
+            </details>
+            <details>
+              <summary data-l10n="0:how_do_i_activate_pro_after_2">
+                买完怎样开通？
+              </summary>
+              <p data-l10n="0:after_paying_sign_in_to_the">
+                付款后用购买时的账号在插件内登录，进入权益页点「刷新权益」即可。若刚付款还在核对，等几秒再刷新一次。
+              </p>
+            </details>
+            <details>
+              <summary data-l10n="0:how_do_i_restore_pro_after">
+                重装插件后怎样恢复？
+              </summary>
+              <p data-l10n="0:pro_is_linked_to_your_account">
+                权益绑定在你的账号上，不依赖本机。重装后登录同一账号，点「恢复权益」即可重新启用，无需再次购买。
+              </p>
+            </details>
+            <details>
+              <summary data-l10n="0:i_paid_but_cant_find_my">
+                付了款但查不到订单怎么办？
+              </summary>
+              <p
+                data-l10n="0:check_that_youre_signed_in_with 1:well_look_up_the_order_please">
+                先确认使用的是购买时的账号，再刷新权益。若仍查不到，请带上购买邮箱和订单编号
+                <a href="#" data-policy="support" data-l10n="0:contact_support"
+                  >联系支持</a
+                >，我们会核实订单，请先不要重复付款。
+              </p>
+            </details>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <!-- ============ 页脚 ============ -->
+    <footer class="lp-footer">
+      <div class="lp-shell">
+        <div class="footer-row">
+          <a class="lp-brand" href="./index.html"
+            ><img src="./assets/icon-128.png" alt="" /><span
+              data-l10n="0:pdf_preflight_2"
+              >PDF 发前检查</span
+            ></a
+          >
+          <nav
+            class="footer-links"
+            aria-label="政策与帮助"
+            data-l10n-aria-label="policies_and_help">
+            <a href="./index.html" data-l10n="0:back_to_home">返回首页</a>
+            <a href="#" data-policy="privacy" data-l10n="0:privacy_policy"
+              >隐私政策</a
+            >
+            <a href="#" data-policy="refund" data-l10n="0:refund_policy"
+              >退款说明</a
+            >
+            <a href="#" data-policy="terms" data-l10n="0:terms_of_use"
+              >使用条款</a
+            >
+            <a href="#" data-policy="support" data-l10n="0:contact_support"
+              >联系支持</a
+            >
+          </nav>
+          <p class="footer-fine" data-l10n="0:pro_payment_footnote">
+            Pro 为一次付费 US$19.99，无订阅、不自动续费。付款由 Stripe
+            处理。具体退款规则以正式条款为准。
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ============ 政策弹窗 ============ -->
+    <dialog class="modal-mask" id="policyModal" aria-labelledby="modalTitle">
+      <div class="modal">
+        <button
+          class="modal-close"
+          id="modalClose"
+          aria-label="关闭"
+          data-l10n-aria-label="close">
+          <svg><use href="#i-x" /></svg>
+        </button>
+        <h3 id="modalTitle"></h3>
+        <p class="m-sub" id="modalSub"></p>
+        <div id="modalBody"></div>
+      </div>
+    </dialog>
+
+    <script type="module" src="./pro.js"></script>
+  </body>
+</html>
