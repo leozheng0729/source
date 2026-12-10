@@ -1,0 +1,89 @@
+.locale-picker {
+  --picker-surface: var(--paper, var(--surface, #fff));
+  --picker-hover: var(--hover, var(--app-2, #f6f6f8));
+  --picker-selected: var(--accent-wash, var(--accent-soft, #eef1fc));
+  --picker-accent: var(--accent-dark, var(--accent, #3b5bdb));
+  display: inline-flex;
+  align-items: center;
+  max-inline-size: 100%;
+  min-inline-size: 0;
+  color: var(--body);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.locale-picker > select[hidden] { display: none; }
+.locale-trigger, .locale-picker > select {
+  min-height: 34px;
+  max-inline-size: 100%;
+  border: 0;
+  border-radius: 8px;
+  padding: 5px 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.locale-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-align: start;
+}
+.locale-trigger span { min-inline-size: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.locale-trigger svg, .locale-menu svg { width: 15px; height: 15px; flex: none; }
+.locale-trigger .locale-chevron { width: 13px; height: 13px; color: var(--muted); transition: transform 150ms ease; }
+.locale-trigger[aria-expanded="true"] .locale-chevron { transform: rotate(180deg); }
+.locale-trigger:hover, .locale-trigger[aria-expanded="true"], .locale-picker > select:hover { background: var(--picker-hover); }
+.locale-picker :is(.locale-trigger, select):focus { outline: none; box-shadow: none; }
+.locale-picker :is(.locale-trigger, select):focus-visible { background: var(--picker-hover); text-decoration: underline; text-underline-offset: 3px; }
+
+.locale-menu {
+  box-sizing: border-box;
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  padding: 5px;
+  inline-size: max-content;
+  min-inline-size: min(204px, calc(100vw - 16px));
+  max-inline-size: min(290px, calc(100vw - 16px));
+  max-block-size: min(420px, var(--picker-space, 420px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--border, var(--line, #e7e7eb));
+  border-radius: 11px;
+  color: inherit;
+  background: var(--picker-surface);
+  box-shadow: 0 8px 24px rgba(30, 32, 38, .14);
+}
+.locale-menu:popover-open { animation: btd-locale-enter 140ms ease-out; }
+@keyframes btd-locale-enter { from { opacity: 0; } to { opacity: 1; } }
+.locale-menu button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 31px;
+  width: 100%;
+  border: 0;
+  border-radius: 6px;
+  padding: 5px 8px;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.locale-menu button:first-child { margin-bottom: 4px; }
+.locale-menu button span { overflow-wrap: anywhere; }
+.locale-menu .locale-check { visibility: hidden; }
+.locale-menu button[aria-checked="true"] { color: var(--picker-accent); background: var(--picker-selected); font-weight: 650; }
+.locale-menu button[aria-checked="true"] .locale-check { visibility: visible; }
+.locale-picker .locale-menu button:focus { outline: none; box-shadow: none; }
+.locale-menu button:hover, .locale-menu button:focus-visible { background: var(--picker-hover); }
+.locale-menu button:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .locale-menu:popover-open { animation: none; }
+  .locale-trigger .locale-chevron { transition: none; }
+}
