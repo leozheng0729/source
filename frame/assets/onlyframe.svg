@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C6CFF"/>
+      <stop offset="1" stop-color="#5B5BD6"/>
+    </linearGradient>
+    <linearGradient id="hl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".92"/>
+    </linearGradient>
+  </defs>
+  <!-- 品牌渐变圆角底 -->
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <!-- 蚂蚁线取景框（截图范围） -->
+  <rect x="22" y="22" width="84" height="84" rx="8" fill="none"
+        stroke="#ffffff" stroke-opacity=".9" stroke-width="5"
+        stroke-dasharray="11 8" stroke-linecap="round"/>
+  <!-- 中心露出块（只露出这里） -->
+  <rect x="46" y="46" width="36" height="36" rx="9" fill="url(#hl)"/>
+  <!-- 露出块内的两条内容线，暗示露出的信息 -->
+  <rect x="53" y="56" width="22" height="3.4" rx="1.7" fill="#5B5BD6" opacity=".85"/>
+  <rect x="53" y="64" width="15" height="3.4" rx="1.7" fill="#5B5BD6" opacity=".6"/>
+</svg>

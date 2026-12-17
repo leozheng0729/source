@@ -1,0 +1,116 @@
+.resource-page {
+  --resource-ink: #1b2034;
+  --resource-muted: #50596e;
+  --resource-accent: #4948a9;
+  --resource-line: #e6e7ef;
+  min-height: 100vh;
+  margin: 0;
+  background: #f7f8fc;
+  color: var(--resource-ink);
+  font:
+    16px/1.65 system-ui,
+    -apple-system,
+    "PingFang SC",
+    sans-serif;
+}
+.resource-page *,
+.resource-page *::before,
+.resource-page *::after {
+  box-sizing: border-box;
+}
+.resource-page a {
+  color: var(--resource-accent);
+}
+.resource-page a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.resource-page a:focus-visible {
+  outline: 2px solid var(--resource-accent);
+  outline-offset: 4px;
+}
+.resource-header {
+  background: #fff;
+  border-bottom: 1px solid var(--resource-line);
+}
+.resource-wrap {
+  width: min(100% - 36px, 840px);
+  margin-inline: auto;
+}
+.resource-header .resource-wrap,
+.resource-header nav,
+.resource-brand,
+.resource-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+}
+.resource-header .resource-wrap {
+  justify-content: space-between;
+  min-height: 66px;
+  padding-block: 9px;
+}
+.resource-header nav {
+  font-size: 14px;
+}
+.resource-header nav a,
+.resource-nav a {
+  text-decoration: none;
+}
+.resource-brand {
+  color: var(--resource-ink);
+  gap: 8px;
+  font-weight: 750;
+}
+.resource-brand img {
+  display: block;
+}
+.resource-nav {
+  padding-block: 18px;
+  font-size: 14px;
+}
+.resource-nav a[aria-current="page"] {
+  font-weight: 750;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.resource-document {
+  margin: 0 0 34px;
+  padding: clamp(20px, 5vw, 44px);
+  border: 1px solid var(--resource-line);
+  border-radius: 16px;
+  background: #fff;
+}
+.resource-document h1 {
+  margin: 0 0 8px;
+  font-size: clamp(29px, 5vw, 39px);
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+.resource-document h2 {
+  margin: 0 0 5px;
+  font-size: 18px;
+  line-height: 1.45;
+}
+.resource-document p {
+  margin: 0;
+  color: var(--resource-muted);
+}
+.resource-document section {
+  margin-top: 23px;
+}
+.resource-actions {
+  margin-top: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px 18px;
+}
+.resource-page .resource-contact {
+  border-radius: 8px;
+  padding: 7px 12px;
+  background: #efedfd;
+  text-decoration: none;
+  font-weight: 700;
+}

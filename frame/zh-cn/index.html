@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OnlyFrame 外部求助图｜只露出选中区域的 Chrome 截图插件</title>
+  <meta name="description" content="在原网页圈出错误提示、同步状态和按钮，其余区域自动遮住。支持局部擦除、页面模板，以及复制和下载 PNG。免费使用，Pro $19.99 一次性买断。">
+  <link rel="canonical" href="https://onlyframe.app/zh-cn/">
+  <link rel="alternate" hreflang="en" href="https://onlyframe.app/">
+  <link rel="alternate" hreflang="zh-CN" href="https://onlyframe.app/zh-cn/">
+  <link rel="alternate" hreflang="x-default" href="https://onlyframe.app/">
+  <meta property="og:site_name" content="OnlyFrame">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="OnlyFrame 外部求助图｜只露出选中区域的 Chrome 截图插件">
+  <meta property="og:description" content="在原网页圈出错误提示、同步状态和按钮，其余区域自动遮住。支持局部擦除、页面模板，以及复制和下载 PNG。免费使用，Pro $19.99 一次性买断。">
+  <meta property="og:url" content="https://onlyframe.app/zh-cn/">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://onlyframe.app/assets/share.png"><meta property="og:image:alt" content="最终截图只露出原来位置的错误提示、同步状态和重试按钮，其他区域为纯黑。">
+  <link rel="icon" href="/assets/onlyframe.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"OnlyFrame","description":"在原网页圈出错误提示、同步状态和按钮，其余区域自动遮住。支持局部擦除、页面模板，以及复制和下载 PNG。免费使用，Pro $19.99 一次性买断。","url":"https://onlyframe.app/zh-cn/","operatingSystem":"Chrome","applicationCategory":"UtilitiesApplication","offers":[{"@type":"Offer","name":"OnlyFrame Free","price":"0","priceCurrency":"USD","url":"https://chromewebstore.google.com/detail/ankijeeaaigkhiocgedokpakefiboaeg"},{"@type":"Offer","name":"OnlyFrame Pro","price":"19.99","priceCurrency":"USD","url":"https://onlyframe.app/zh-cn/#pricing"}]}</script>
+  <script src="/assets/demo.js" defer></script>
+</head>
+<body class="site">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol><symbol id="i-erase" viewBox="0 0 24 24"><path d="M4 15.5 13 5a2 2 0 0 1 3 0l4 4a2 2 0 0 1 0 3l-8 8H8z"/><path d="M9 20h12M7 11l6 6"/></symbol><symbol id="i-template" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></symbol><symbol id="i-cursor" viewBox="0 0 24 24"><path d="m5 3 14 8-6 1.6L10 19z"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z" fill="currentColor" stroke="none"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3"/></symbol><symbol id="i-replay" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 6M20 5v6h-6"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></symbol><symbol id="i-chrome" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/><path d="M12 3v5.6M4.2 8l4.9 2.8M19.8 8l-4.9 2.8"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8.5 8 9 4.5-.5 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol></defs></svg>
+  <header class="wrap nav">
+    <a class="brand" href="/zh-cn/"><img src="/assets/onlyframe.svg" width="33" height="33" alt=""><span>OnlyFrame</span><span class="sep">·</span><span class="tag">外部求助图</span></a>
+    <nav class="links" aria-label="导航"><a href="#how">怎么用</a><a href="#scenes">使用场景</a><a href="#compare">工具对比</a><a href="#pricing">价格</a><a href="#faq">常见问题</a></nav>
+    <div class="cta"><a class="lang" href="/" hreflang="en" lang="en"><svg aria-hidden="true"><use href="#i-globe"></use></svg> English</a><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/ankijeeaaigkhiocgedokpakefiboaeg"><svg aria-hidden="true"><use href="#i-chrome"></use></svg> 免费添加到 Chrome</a></div>
+  </header>
+  <main>
+    <section class="hero"><div class="wrap">
+      <div class="copy">
+        <p class="eyebrow"><span class="dot"></span>原网页框选 · 只露出选中区域</p>
+        <h1>只露出你圈的区域，<br><span class="hl">其余自动遮住。</span></h1>
+        <p class="sub">供应商要看后台报错？在原网页<b>圈出错误提示、同步状态和重试按钮</b>。收货地址和内部备注会被遮住，处理好的截图可以<b>直接复制发送</b>。</p>
+        <div class="actions"><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/ankijeeaaigkhiocgedokpakefiboaeg"><svg aria-hidden="true"><use href="#i-chrome"></use></svg> 免费添加到 Chrome</a><a href="#how" class="btn btn-ghost" data-watch><svg aria-hidden="true"><use href="#i-play"></use></svg> 看 12 秒演示</a></div>
+        <p class="price-note"><svg aria-hidden="true"><use href="#i-check"></use></svg> 基础截图免费 · Pro $19.99 一次性买断 · 无订阅</p>
+        <div class="trust"><div><svg aria-hidden="true"><use href="#i-shield"></use></svg> 截图在浏览器内处理，不上传</div><div><svg aria-hidden="true"><use href="#i-check"></use></svg> 免费截图无需注册</div></div>
+      </div>
+      <div class="visual" data-share-scene>
+    <span class="float-tag vt-src">原网页</span><span class="float-tag vt-out">最终 PNG · 露出 3 处</span>
+    <div class="compare"><div class="showcase before" role="img" aria-label="订单详情原页：错误提示、同步状态、重试按钮与收货信息、内部备注同屏。">
+      <div class="board-top"><i></i><i></i><i></i><span>Nimbus / SO-0088</span></div>
+      <div class="order-page" aria-hidden="true">
+        <div class="order-nav"><strong>Nimbus</strong><div >工作台</div><div class="selected">订单管理</div><div >商品库存</div><div >同步日志</div></div>
+        <div class="order-data">
+          <div class="order-title"><strong>订单详情</strong><span>同步失败</span></div>
+          <div class="order-error reveal-1"><strong>同步失败 · SKU_MAPPING_MISSING</strong><small>商品 SKU 未映射，未能推送订单。</small></div>
+          <div class="order-controls"><span class="order-status reveal-2">同步状态 · 失败</span><span class="order-retry reveal-3">↻ 重试同步</span></div>
+          <div class="order-fields">
+            <div><strong>收货信息</strong><small>演示收件人 · 示例路 88 号</small></div>
+            <div><strong>内部备注</strong><small>演示记录 · 周末发货</small></div>
+          </div>
+        </div>
+        <div class="demo-cover"></div>
+      </div>
+      
+    </div><span class="arrow"><svg aria-hidden="true"><use href="#i-arrow"></use></svg></span><div class="showcase after" role="img" aria-label="最终截图只露出原来位置的错误提示、同步状态和重试按钮，其他区域为纯黑。">
+      <div class="board-top"><i></i><i></i><i></i><span>order-sync.png</span></div>
+      <div class="order-page" aria-hidden="true">
+        <div class="order-nav"><strong>Nimbus</strong><div >工作台</div><div class="selected">订单管理</div><div >商品库存</div><div >同步日志</div></div>
+        <div class="order-data">
+          <div class="order-title"><strong>订单详情</strong><span>同步失败</span></div>
+          <div class="order-error reveal-1"><strong>同步失败 · SKU_MAPPING_MISSING</strong><small>商品 SKU 未映射，未能推送订单。</small></div>
+          <div class="order-controls"><span class="order-status reveal-2">同步状态 · 失败</span><span class="order-retry reveal-3">↻ 重试同步</span></div>
+          <div class="order-fields">
+            <div><strong>收货信息</strong><small>演示收件人 · 示例路 88 号</small></div>
+            <div><strong>内部备注</strong><small>演示记录 · 周末发货</small></div>
+          </div>
+        </div>
+        <div class="demo-cover"></div>
+      </div>
+      
+    </div></div>
+  </div>
+    </div></section>
+
+    <section class="section" id="how"><div class="wrap">
+      <header class="sec-head"><div class="k">12 秒看懂</div><h2>一笔订单同步失败，怎么截图给供应商？</h2><p>三步操作，不播放动画也能看懂。</p></header>
+      <div class="demo" data-demo>
+        <div class="demo-stage"><div class="showcase demo" data-demo-board data-stage="0">
+      <div class="board-top"><i></i><i></i><i></i><span>Nimbus / SO-0088</span></div>
+      <div class="order-page" aria-hidden="true">
+        <div class="order-nav"><strong>Nimbus</strong><div >工作台</div><div class="selected">订单管理</div><div >商品库存</div><div >同步日志</div></div>
+        <div class="order-data">
+          <div class="order-title"><strong>订单详情</strong><span>同步失败</span></div>
+          <div class="order-error reveal-1"><strong>同步失败 · SKU_MAPPING_MISSING</strong><small>商品 SKU 未映射，未能推送订单。</small></div>
+          <div class="order-controls"><span class="order-status reveal-2">同步状态 · 失败</span><span class="order-retry reveal-3">↻ 重试同步</span></div>
+          <div class="order-fields">
+            <div><strong>收货信息</strong><small>演示收件人 · 示例路 88 号</small></div>
+            <div><strong>内部备注</strong><small>演示记录 · 周末发货</small></div>
+          </div>
+        </div>
+        <div class="demo-cover"></div><div class="demo-crop"></div>
+      </div>
+      <span class="demo-copied"><svg aria-hidden="true"><use href="#i-check"></use></svg> PNG 已复制</span>
+    </div><p class="demo-caption" data-caption>供应商要看报错，订单资料也在这一页。</p></div>
+        <div class="player" hidden>
+          <button class="pb" type="button" data-toggle data-play="播放" data-pause="暂停" aria-label="播放">
+            <span data-play-icon><svg aria-hidden="true"><use href="#i-play"></use></svg></span><span data-pause-icon hidden><svg aria-hidden="true"><use href="#i-pause"></use></svg></span>
+          </button>
+          <span class="tm" data-clock>00:00 / 00:12</span>
+          <input type="range" min="0" max="12000" step="100" value="0" aria-label="演示进度" data-seek>
+          <button class="replay" type="button" data-replay aria-label="重播" title="重播"><svg aria-hidden="true"><use href="#i-replay"></use></svg></button>
+        </div>
+        <ol class="demo-strip">
+          <li class="frame" data-frame="0"><span class="num">0–3 s</span><div class="cap"><strong class="t">报错和资料在同一页</strong><p class="d">供应商要看报错，订单资料也在这一页。</p></div></li><li class="frame" data-frame="1"><span class="num">3–5 s</span><div class="cap"><strong class="t">① 框出截图范围</strong><p class="d">点开 OnlyFrame，直接在订单页拖出范围。</p></div></li><li class="frame" data-frame="2"><span class="num">5–9 s</span><div class="cap"><strong class="t">② 圈出要分享的三处</strong><p class="d">依次圈出错误提示、同步状态、重试按钮。</p></div></li><li class="frame" data-frame="3"><span class="num">9–12 s</span><div class="cap"><strong class="t">③ 复制 PNG，直接发送</strong><p class="d">移出选区，其余自动遮住。复制成图后就可以发。</p></div></li>
+        </ol>
+      </div>
+    </div></section>
+    <section class="section alt" id="features"><div class="wrap">
+      <header class="sec-head"><div class="k">从发一张图，到下次直接套用</div><h2>发图这件事，做到刚刚好</h2><p>免费版就能完整做出一张可发给外部的截图。每一步都在原网页操作。</p></header>
+      <div class="feat-grid"><article class="feat"><div class="ic"><svg aria-hidden="true"><use href="#i-cursor"></use></svg></div><h3>在原网页直接选</h3><p>矩形或椭圆露出任意几处，圈完还能移动、缩放或撤销。</p></article><article class="feat"><div class="ic"><svg aria-hidden="true"><use href="#i-erase"></use></svg></div><h3>露出区里有邮箱？单独擦掉</h3><p>框住字段，用附近背景色覆盖它，周围内容照常显示。</p></article><article class="feat"><div class="ic"><svg aria-hidden="true"><use href="#i-copy"></use></svg></div><h3>复制就能发</h3><p>直接复制或下载 PNG，也可以用快捷键。对方看得懂问题在页面哪里。</p></article><article class="feat"><div class="ic"><svg aria-hidden="true"><use href="#i-template"></use></svg></div><h3>常用页面，存成模板</h3><p>记下范围、露出区和擦除位置。下次套用后检查一眼再发。模板只存配置，不存原图。</p></article></div>
+    </div></section>
+    <section class="section" id="scenes"><div class="wrap">
+      <header class="sec-head"><div class="k">使用场景</div><h2>三种常见的「截个图我看看」</h2><p>只放对方需要看的几处，其余遮住。</p></header>
+      <div class="case-grid"><article class="case"><div class="to">发给供应商</div><h3>排查订单同步失败</h3><p>后台报错和订单资料在同一页。</p><div class="need"><b>对方看：</b>错误提示、同步状态、重试按钮<br><b>遮住：</b>收货地址、内部备注</div></article><article class="case"><div class="to">发给外包开发者</div><h3>复现后台报错</h3><p>保留足够的技术细节，方便对方定位问题。</p><div class="need"><b>对方看：</b>详细错误、请求状态<br><b>遮住：</b>客户信息、结算价</div></article><article class="case"><div class="to">发给外部客服</div><h3>说明配置问题</h3><p>让对方看清是哪一处配置出错。</p><div class="need"><b>对方看：</b>配置项、错误提示<br><b>遮住：</b>内部备注、账号信息</div></article></div>
+    </div></section>
+    <section class="section alt" id="compare"><div class="wrap">
+      <header class="sec-head"><div class="k">工具对比</div><h2>不同的截图任务，怎么选？</h2><p>一张订单图只需要发三处，就圈这三处。</p></header>
+      <div class="compare-wrap"><table class="cmp-table"><thead><tr><th scope="col">工具</th><th scope="col">更适合的任务</th><th scope="col">典型用法</th></tr></thead><tbody>
+      <tr class="ours"><th scope="row"><a href="#how">OnlyFrame</a></th><td>把含敏感信息的后台页面截图发给外部</td><td>圈出多处要分享的内容，其余自动遮住</td></tr><tr ><th scope="row"><a href="https://gofullpage.com/">GoFullPage</a></th><td>保存完整的长网页</td><td>捕获整页截图</td></tr><tr ><th scope="row"><a href="https://www.awesomescreenshot.com/">Awesome Screenshot</a></th><td>给截图加标注，或录制操作过程</td><td>截图、标注和录屏</td></tr>
+      </tbody></table></div><p class="compare-note">对比的是各工具的主要工作方式。更多功能请参见各自官网。</p>
+    </div></section>
+    <section class="section" id="pricing"><div class="wrap">
+      <header class="sec-head"><div class="k">价格</div><h2>偶尔发图免费，经常发图用模板</h2><p>付一次 $19.99，在同一个页面存多套模板，下次按收件人直接套用。</p></header>
+      <div class="price-grid">
+        <article class="pcard">
+          <h3>免费版</h3><div class="amt">$0</div><div class="bill">基础截图 · 无需订阅</div>
+          <ul><li>在原网页截图，多区域露出</li><li>纯黑和黑白马赛克遮挡</li><li>局部擦除敏感字段</li><li>快捷键复制或下载 PNG</li><li>每个页面可保存 1 套模板</li></ul><a class="btn btn-ghost" href="https://chromewebstore.google.com/detail/ankijeeaaigkhiocgedokpakefiboaeg"><svg aria-hidden="true"><use href="#i-chrome"></use></svg> 免费添加到 Chrome</a>
+        </article>
+        <article class="pcard pro">
+          <h3>OnlyFrame Pro</h3><div class="amt">$19.99 <small>USD</small></div><div class="bill"><b>一次性买断 · 无订阅 · 不自动续费</b></div>
+          <ul><li>包含全部免费功能</li><li>同一页面可保存多套命名模板</li><li>按收件人快速套用，检查后发送</li><li>另有模糊遮挡效果</li></ul>
+          <a class="btn btn-primary" href="#buy-pro">查看 Pro · $19.99</a>
+        </article>
+      </div>
+      <div class="price-example"><div class="ex-l"><b>付费后少做什么？</b>同一张订单页，存两套模板，下次按收件人选一套。</div>
+        <div class="tpls"><div class="tpl"><b>发给供应商</b>同步状态 · 简短错误 · 重试按钮<span class="dots" aria-hidden="true"><i></i><i></i><i></i><i class="g"></i></span></div><div class="tpl"><b>发给开发者</b>详细错误 · 请求状态 · 重试按钮<span class="dots" aria-hidden="true"><i></i><i></i><i></i><i class="g"></i></span></div></div>
+      </div>
+      <div class="price-example" id="buy-pro"><div class="ex-l"><b>安装后去哪购买？</b>安装 OnlyFrame 后，打开插件设置，点击「升级 Pro」登录并付款。已购买时，用相同账号登录即可验证订单。</div><a class="btn btn-ghost" href="https://chromewebstore.google.com/detail/ankijeeaaigkhiocgedokpakefiboaeg"><svg aria-hidden="true"><use href="#i-chrome"></use></svg> 免费添加到 Chrome</a></div>
+    </div></section>
+    <section class="section alt" id="faq"><div class="wrap">
+      <header class="sec-head"><div class="k">常见问题</div><h2>你可能会问</h2></header>
+      <div class="faq"><article class="q"><h3><span class="qm" aria-hidden="true">Q</span> 可以一次露出多个区域吗？</h3><p>可以。矩形和椭圆可以混用，露出的内容保留在原来的位置。</p></article><article class="q" id="privacy"><h3><span class="qm" aria-hidden="true">Q</span> 原始截图会上传吗？</h3><p>截图在浏览器内处理，模板只保存配置，不保存原图。购买 Pro 时，登录和付款分别由 Supabase 和 Stripe 处理。</p></article><article class="q"><h3><span class="qm" aria-hidden="true">Q</span> 敏感信息适合用哪种遮挡？</h3><p>需要彻底盖住的内容，请用 100% 纯黑或局部擦除。马赛克和模糊可能保留部分轮廓。</p></article><article class="q"><h3><span class="qm" aria-hidden="true">Q</span> Pro 是订阅吗？</h3><p>不是。OnlyFrame Pro 为 $19.99 美元一次性买断，不会自动续费。</p></article></div>
+    </div></section>
+  </main>
+  <footer class="foot"><div class="wrap">
+    <div class="top"><h2>下次有人说「截个图我看看」，只发他需要看的那几块。</h2><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/ankijeeaaigkhiocgedokpakefiboaeg"><svg aria-hidden="true"><use href="#i-chrome"></use></svg> 免费添加到 Chrome</a></div>
+    <div class="bot"><div class="brandline"><img src="/assets/onlyframe.svg" width="33" height="33" alt=""> OnlyFrame</div>
+    <nav class="fl footer-resources" aria-label="帮助与政策"><a href="/zh-cn/help/">使用帮助</a><a href="/zh-cn/support/">联系支持</a><a href="/zh-cn/privacy/">隐私政策</a><a href="/zh-cn/terms/">使用条款</a><a href="/zh-cn/refund/">退款政策</a></nav>
+    <div class="fl footer-languages"><a href="/zh-cn/" lang="zh-CN">简体中文</a><a href="/" lang="en">English</a></div>
+    <small>© OnlyFrame · 基础截图免费 · Pro $19.99 一次性买断 · 无订阅</small></div>
+  </div></footer>
+</body>
+</html>

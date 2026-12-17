@@ -15,6 +15,9 @@ https://leozheng0729.github.io/source/pdf/
 Back to Draft: YouTube Timestamp Saver for Google Docs
 https://leozheng0729.github.io/source/draft/
 
+OnlyFrame - Screenshot + Show Selected Areas + Hide Everything Else
+https://leozheng0729.github.io/source/frame/
+
 ## 中文版｜PDF 发前检查
 
 **功能介绍**  
